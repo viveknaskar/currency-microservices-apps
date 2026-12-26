@@ -15,7 +15,7 @@ services:
       EUREKA.CLIENT.SERVICEURL.DEFAULTZONE: http://naming-server:8761/eureka
       EUREKA.CLIENT.FETCHREGISTRY: "true"
       SPRING.ZIPKIN.BASEURL: http://zipkin-server:9411/
-      RABBIT_URL: amqp://guest:guest@rabbithq:5672
+      RABBIT_URL: amqp://guest:guest@rabbitmq:5672
       SPRING_RABBITMQ_HOST: rabbitmq
       SPRING_ZIPKIN_SENDER_TYPE: rabbit
 
@@ -34,7 +34,7 @@ services:
       EUREKA.CLIENT.SERVICEURL.DEFAULTZONE: http://naming-server:8761/eureka
       EUREKA.CLIENT.FETCHREGISTRY: "true"
       SPRING.ZIPKIN.BASEURL: http://zipkin-server:9411/
-      RABBIT_URL: amqp://guest:guest@rabbithq:5672
+      RABBIT_URL: amqp://guest:guest@rabbitmq:5672
       SPRING_RABBITMQ_HOST: rabbitmq
       SPRING_ZIPKIN_SENDER_TYPE: rabbit
 
@@ -52,7 +52,7 @@ services:
       EUREKA.CLIENT.SERVICEURL.DEFAULTZONE: http://naming-server:8761/eureka
       EUREKA.CLIENT.FETCHREGISTRY: "true"
       SPRING.ZIPKIN.BASEURL: http://zipkin-server:9411/
-      RABBIT_URL: amqp://guest:guest@rabbithq:5672
+      RABBIT_URL: amqp://guest:guest@rabbitmq:5672
       SPRING_RABBITMQ_HOST: rabbitmq
       SPRING_ZIPKIN_SENDER_TYPE: rabbit
 
@@ -75,7 +75,7 @@ services:
     networks:
       - currency-network
     environment:
-      RABBIT_URL: amqp://guest:guest@rabbithq:5672
+      RABBIT_URL: amqp://guest:guest@rabbitmq:5672
 
   rabbitmq:
     image: rabbitmq:3.8.17-management
