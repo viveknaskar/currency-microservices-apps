@@ -1,0 +1,27 @@
+### Build output ###
+target/
+!**/src/main/**/target/
+!**/src/test/**/target/
+out/
+
+### IntelliJ IDEA ###
+.idea/
+*.iws
+*.iml
+*.ipr
+
+### Eclipse / STS ###
+.classpath
+.factorypath
+.project
+.settings/
+
+### VS Code ###
+.vscode/
+
+### OS ###
+.DS_Store
+
+### Logs and local environment ###
+*.log
+.env
