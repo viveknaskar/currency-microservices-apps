@@ -1,6 +1,6 @@
 # currency-microservices-apps
 
-Two microservices demos built with Java 11, Spring Boot 2.4 and Spring Cloud.
+Two microservices demos built with Java 25, Spring Boot 4.2 and Spring Cloud.
 
 ## Currency app
 
@@ -72,13 +72,13 @@ mvn spring-boot:run
 | Service | What it does | Port |
 | --- | --- | --- |
 | [spring-cloud-config-server](spring-cloud-config-server) | Holds the settings for the default, dev and qa profiles | 8888 |
-| [microservice-limits-service](microservice-limits-service) | Reads its minimum and maximum limits from the config server | 8080 |
+| [limit-service](limit-service) | Reads its minimum and maximum limits from the config server | 8080 |
 
 ```mermaid
 flowchart LR
-    client(["Client"]) -->|"GET /limits"| limits["microservice-limits-service<br/>:8080"]
+    client(["Client"]) -->|"GET /limits"| limits["limit-service<br/>:8080"]
     limits -->|"load settings at startup<br/>(dev profile)"| config["spring-cloud-config-server<br/>:8888"]
     config -->|"read"| files[("config/limits-service<br/>default, dev, qa")]
 ```
 
-Start `spring-cloud-config-server` first, then `microservice-limits-service`. The Docker Compose file does not include these two.
+Start `spring-cloud-config-server` first, then `limit-service`. The Docker Compose file does not include these two.
